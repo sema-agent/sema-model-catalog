@@ -1,0 +1,11 @@
+{
+  "id": "sglang",
+  "name": "SGLang (local)",
+  "baseUrl": "http://127.0.0.1:30000/v1",
+  "api": "openai-completions",
+  "authEnv": "SGLANG_API_KEY",
+  "models": [],
+  "modelViaFamily": true,
+  "note": "models discovered at runtime from /v1/models.",
+  "source": "openclaw extensions/sglang/defaults.ts + extensions/sglang/models.ts"
+}

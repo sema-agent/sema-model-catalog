@@ -1,0 +1,25 @@
+{
+  "id": "qwen-intl",
+  "name": "Qwen (DashScope Intl)",
+  "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+  "api": "openai-completions",
+  "authEnv": "DASHSCOPE_API_KEY",
+  "models": [
+    {
+      "id": "qwen3.5-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen3.6-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen3-coder-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    }
+  ],
+  "source": "openclaw extensions/qwen/provider-catalog.ts (standard-api-key intl endpoint) + scripts/lib/official-external-provider-catalog.json"
+}

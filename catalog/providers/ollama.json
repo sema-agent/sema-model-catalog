@@ -1,0 +1,11 @@
+{
+  "id": "ollama",
+  "name": "Ollama (local)",
+  "baseUrl": "http://127.0.0.1:11434/v1",
+  "api": "openai-completions",
+  "authEnv": "OLLAMA_API_KEY",
+  "models": [],
+  "modelViaFamily": true,
+  "note": "openclaw uses Ollama's native API at http://127.0.0.1:11434 (discovery via /api/tags); Ollama's documented OpenAI-compatible endpoint is /v1, which sema can use directly. Cloud variant https://ollama.com falls back to openai-completions in openclaw too.",
+  "source": "openclaw extensions/ollama/src/defaults.ts + extensions/ollama/api.ts (baseUrl /v1 suffix is Ollama's documented OpenAI-compat path, not from openclaw code)"
+}

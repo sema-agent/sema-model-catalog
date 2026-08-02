@@ -1,0 +1,38 @@
+{
+  "id": "mistral",
+  "name": "Mistral",
+  "baseUrl": "https://api.mistral.ai/v1",
+  "api": "openai-completions",
+  "authEnv": "MISTRAL_API_KEY",
+  "consoleUrl": "https://console.mistral.ai/api-keys",
+  "models": [
+    {
+      "id": "mistral-large-latest",
+      "contextWindow": 262144,
+      "maxTokens": 16384
+    },
+    {
+      "id": "devstral-medium-latest",
+      "contextWindow": 262144,
+      "maxTokens": 32768
+    },
+    {
+      "id": "codestral-latest",
+      "contextWindow": 256000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "mistral-medium-2508",
+      "contextWindow": 262144,
+      "maxTokens": 8192
+    },
+    {
+      "id": "mistral-small-latest",
+      "contextWindow": 128000,
+      "maxTokens": 16384,
+      "cheapHint": true
+    }
+  ],
+  "note": "openclaw extension catalog declares openai-completions; packages/ai also has a native mistral-conversations transport (not needed for /v1 chat completions).",
+  "source": "openclaw extensions/mistral/provider-catalog.ts + packages/ai/src/providers/mistral.ts"
+}

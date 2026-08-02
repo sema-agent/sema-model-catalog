@@ -1,0 +1,49 @@
+{
+  "id": "anthropic",
+  "name": "Anthropic",
+  "baseUrl": "https://api.anthropic.com",
+  "api": "anthropic-messages",
+  "authEnv": "ANTHROPIC_API_KEY",
+  "consoleUrl": "https://console.anthropic.com/settings/keys",
+  "signupUrl": "https://console.anthropic.com/",
+  "models": [
+    {
+      "id": "claude-fable-5",
+      "contextWindow": 200000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "claude-opus-4-8",
+      "contextWindow": 200000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "claude-sonnet-5",
+      "contextWindow": 200000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "contextWindow": 200000,
+      "maxTokens": 64000,
+      "cheapHint": true
+    },
+    {
+      "id": "claude-opus-4-7",
+      "contextWindow": 200000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "contextWindow": 200000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "claude-opus-4-6",
+      "contextWindow": 200000,
+      "maxTokens": 64000
+    }
+  ],
+  "note": "openclaw lists claude-fable-5/claude-opus-4-8 at 1M ctx / 128k out (requires context-1m beta header); kept sema's conservative 200k/64k for existing ids. openclaw also honors ANTHROPIC_OAUTH_TOKEN before ANTHROPIC_API_KEY.",
+  "source": "openclaw extensions/anthropic/register.runtime.ts + packages/ai/src/providers/anthropic.ts + packages/ai/src/env-api-keys.ts"
+}

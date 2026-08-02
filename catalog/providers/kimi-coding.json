@@ -1,0 +1,26 @@
+{
+  "id": "kimi-coding",
+  "name": "Kimi Coding (subscription)",
+  "baseUrl": "https://api.kimi.com/coding/",
+  "api": "anthropic-messages",
+  "authEnv": "KIMI_API_KEY",
+  "models": [
+    {
+      "id": "kimi-for-coding",
+      "contextWindow": 262144,
+      "maxTokens": 32768
+    },
+    {
+      "id": "kimi-code",
+      "contextWindow": 262144,
+      "maxTokens": 32768
+    },
+    {
+      "id": "k2p5",
+      "contextWindow": 262144,
+      "maxTokens": 32768
+    }
+  ],
+  "note": "openclaw also accepts KIMICODE_API_KEY.",
+  "source": "openclaw extensions/kimi-coding/provider-catalog.ts + packages/ai/src/env-api-keys.ts"
+}

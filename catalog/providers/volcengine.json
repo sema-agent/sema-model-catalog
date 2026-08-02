@@ -1,0 +1,37 @@
+{
+  "id": "volcengine",
+  "name": "Volcengine Ark (Doubao)",
+  "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+  "api": "openai-completions",
+  "authEnv": "VOLCANO_ENGINE_API_KEY",
+  "consoleUrl": "https://console.volcengine.com/ark",
+  "models": [
+    {
+      "id": "doubao-seed-code-preview-251028",
+      "contextWindow": 256000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "doubao-seed-1-8-251228",
+      "contextWindow": 256000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "kimi-k2-5-260127",
+      "contextWindow": 256000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "glm-4-7-251222",
+      "contextWindow": 200000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "deepseek-v3-2-251201",
+      "contextWindow": 128000,
+      "maxTokens": 4096
+    }
+  ],
+  "note": "coding-plan variant: https://ark.cn-beijing.volces.com/api/coding/v3 (models ark-code-latest, doubao-seed-code, glm-4.7, kimi-k2-thinking, kimi-k2.5).",
+  "source": "openclaw extensions/volcengine/models.ts + extensions/volcengine/openclaw.plugin.json"
+}

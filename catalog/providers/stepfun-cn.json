@@ -1,0 +1,16 @@
+{
+  "id": "stepfun-cn",
+  "name": "StepFun (CN)",
+  "baseUrl": "https://api.stepfun.com/v1",
+  "api": "openai-completions",
+  "authEnv": "STEPFUN_API_KEY",
+  "consoleUrl": "https://platform.stepfun.com/",
+  "models": [
+    {
+      "id": "step-3.5-flash",
+      "contextWindow": 262144,
+      "maxTokens": 65536
+    }
+  ],
+  "source": "openclaw extensions/stepfun/provider-catalog.ts"
+}

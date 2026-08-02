@@ -1,0 +1,16 @@
+{
+  "id": "stepfun",
+  "name": "StepFun (Global)",
+  "baseUrl": "https://api.stepfun.ai/v1",
+  "api": "openai-completions",
+  "authEnv": "STEPFUN_API_KEY",
+  "models": [
+    {
+      "id": "step-3.5-flash",
+      "contextWindow": 262144,
+      "maxTokens": 65536
+    }
+  ],
+  "note": "Step Plan (subscription) endpoints: api.stepfun.ai/step_plan/v1 and api.stepfun.com/step_plan/v1 with model step-3.5-flash-2603.",
+  "source": "openclaw extensions/stepfun/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
+}

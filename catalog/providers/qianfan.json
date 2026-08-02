@@ -1,0 +1,21 @@
+{
+  "id": "qianfan",
+  "name": "Qianfan (Baidu)",
+  "baseUrl": "https://qianfan.baidubce.com/v2",
+  "api": "openai-completions",
+  "authEnv": "QIANFAN_API_KEY",
+  "consoleUrl": "https://console.bce.baidu.com/qianfan/",
+  "models": [
+    {
+      "id": "ernie-5.0-thinking-preview",
+      "contextWindow": 119000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "deepseek-v3.2",
+      "contextWindow": 98304,
+      "maxTokens": 32768
+    }
+  ],
+  "source": "openclaw extensions/qianfan/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
+}

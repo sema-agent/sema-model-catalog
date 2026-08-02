@@ -1,0 +1,43 @@
+{
+  "id": "qwen",
+  "name": "Qwen (DashScope)",
+  "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "api": "openai-completions",
+  "authEnv": "DASHSCOPE_API_KEY",
+  "consoleUrl": "https://bailian.console.aliyun.com/",
+  "models": [
+    {
+      "id": "qwen3.5-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen3.5-flash",
+      "contextWindow": 262144,
+      "maxTokens": 32768,
+      "cheapHint": true
+    },
+    {
+      "id": "qwen3-coder-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen3.6-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen3-max-2026-01-23",
+      "contextWindow": 262144,
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen3-coder-next",
+      "contextWindow": 262144,
+      "maxTokens": 65536
+    }
+  ],
+  "note": "openclaw also lists coding-plan endpoints coding.dashscope.aliyuncs.com/v1 (CN) and coding-intl.dashscope.aliyuncs.com/v1 (intl), plus portal.qwen.ai/v1 (OAuth). openclaw env order: QWEN_API_KEY, MODELSTUDIO_API_KEY, DASHSCOPE_API_KEY.",
+  "source": "openclaw extensions/qwen/provider-catalog.ts + extensions/qwen/models.ts + scripts/lib/official-external-provider-catalog.json"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zai",
+  "name": "Z.AI (GLM Global)",
+  "baseUrl": "https://api.z.ai/api/paas/v4",
+  "api": "openai-completions",
+  "authEnv": "ZAI_API_KEY",
+  "consoleUrl": "https://z.ai/manage-apikey/apikey-list",
+  "models": [
+    {
+      "id": "glm-5.2",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "glm-5.1",
+      "contextWindow": 202800,
+      "maxTokens": 131100
+    },
+    {
+      "id": "glm-5",
+      "contextWindow": 202800,
+      "maxTokens": 131100
+    },
+    {
+      "id": "glm-5-turbo",
+      "contextWindow": 202800,
+      "maxTokens": 131100
+    },
+    {
+      "id": "glm-4.7",
+      "contextWindow": 204800,
+      "maxTokens": 131072
+    },
+    {
+      "id": "glm-4.7-flash",
+      "contextWindow": 200000,
+      "maxTokens": 131072,
+      "cheapHint": true
+    }
+  ],
+  "note": "coding-plan endpoint: https://api.z.ai/api/coding/paas/v4. openclaw also accepts Z_AI_API_KEY.",
+  "source": "openclaw extensions/zai/model-definitions.ts + scripts/lib/official-external-provider-catalog.json (zai entry)"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "byteplus",
+  "name": "BytePlus Ark",
+  "baseUrl": "https://ark.ap-southeast.bytepluses.com/api/v3",
+  "api": "openai-completions",
+  "authEnv": "BYTEPLUS_API_KEY",
+  "consoleUrl": "https://console.byteplus.com/",
+  "models": [
+    {
+      "id": "seed-1-8-251228",
+      "contextWindow": 256000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "kimi-k2-5-260127",
+      "contextWindow": 256000,
+      "maxTokens": 32768
+    },
+    {
+      "id": "glm-4-7-251222",
+      "contextWindow": 200000,
+      "maxTokens": 4096
+    }
+  ],
+  "note": "coding-plan variant: https://ark.ap-southeast.bytepluses.com/api/coding/v3.",
+  "source": "openclaw extensions/byteplus/models.ts + extensions/byteplus/openclaw.plugin.json"
+}

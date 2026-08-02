@@ -1,0 +1,29 @@
+{
+  "id": "huggingface",
+  "name": "Hugging Face (Router)",
+  "baseUrl": "https://router.huggingface.co/v1",
+  "api": "openai-completions",
+  "authEnv": "HF_TOKEN",
+  "consoleUrl": "https://huggingface.co/settings/tokens",
+  "signupUrl": "https://huggingface.co/join",
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-V3.1",
+      "contextWindow": 131072,
+      "maxTokens": 8192
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "contextWindow": 131072,
+      "maxTokens": 8192
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "contextWindow": 131072,
+      "maxTokens": 8192
+    }
+  ],
+  "modelViaFamily": true,
+  "note": "openclaw also accepts HUGGINGFACE_HUB_TOKEN.",
+  "source": "openclaw extensions/huggingface/models.ts + extensions/huggingface/provider-catalog.ts"
+}

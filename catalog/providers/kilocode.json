@@ -1,0 +1,11 @@
+{
+  "id": "kilocode",
+  "name": "Kilo Gateway",
+  "baseUrl": "https://api.kilo.ai/api/gateway/",
+  "api": "openai-completions",
+  "authEnv": "KILOCODE_API_KEY",
+  "models": [],
+  "modelViaFamily": true,
+  "note": "openclaw fetches models dynamically; fallback model kilo/auto (1000000/128000).",
+  "source": "openclaw extensions/kilocode/provider-catalog.ts + extensions/kilocode/onboard.ts"
+}

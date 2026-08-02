@@ -1,0 +1,23 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "api": "openai-completions",
+  "authEnv": "OPENROUTER_API_KEY",
+  "consoleUrl": "https://openrouter.ai/keys",
+  "signupUrl": "https://openrouter.ai/",
+  "models": [
+    {
+      "id": "openrouter/auto",
+      "contextWindow": 200000,
+      "maxTokens": 8192
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    }
+  ],
+  "modelViaFamily": true,
+  "source": "openclaw extensions/openrouter/provider-catalog.ts + extensions/openrouter/models.ts"
+}

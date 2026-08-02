@@ -1,0 +1,22 @@
+{
+  "id": "venice",
+  "name": "Venice AI",
+  "baseUrl": "https://api.venice.ai/api/v1",
+  "api": "openai-completions",
+  "authEnv": "VENICE_API_KEY",
+  "models": [
+    {
+      "id": "llama-3.3-70b",
+      "contextWindow": 128000,
+      "maxTokens": 4096
+    },
+    {
+      "id": "qwen3-235b-a22b-instruct-2507",
+      "contextWindow": 128000,
+      "maxTokens": 16384
+    }
+  ],
+  "modelViaFamily": true,
+  "note": "openclaw discovers models dynamically from /models; the above are from its static fallback.",
+  "source": "openclaw extensions/venice/models.ts + extensions/venice/provider-catalog.ts"
+}

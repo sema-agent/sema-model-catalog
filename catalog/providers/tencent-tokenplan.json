@@ -1,0 +1,15 @@
+{
+  "id": "tencent-tokenplan",
+  "name": "Tencent TokenPlan",
+  "baseUrl": "https://api.lkeap.cloud.tencent.com/plan/v3",
+  "api": "openai-completions",
+  "authEnv": "TOKENPLAN_API_KEY",
+  "models": [
+    {
+      "id": "hy3",
+      "contextWindow": 256000,
+      "maxTokens": 64000
+    }
+  ],
+  "source": "openclaw extensions/tencent/models.ts + scripts/lib/official-external-provider-catalog.json"
+}

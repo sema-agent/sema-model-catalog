@@ -1,0 +1,21 @@
+{
+  "id": "minimax-cn",
+  "name": "MiniMax (CN)",
+  "baseUrl": "https://api.minimaxi.com/anthropic",
+  "api": "anthropic-messages",
+  "authEnv": "MINIMAX_CN_API_KEY",
+  "consoleUrl": "https://platform.minimaxi.com/",
+  "models": [
+    {
+      "id": "MiniMax-M3",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "MiniMax-M2.7",
+      "contextWindow": 204800,
+      "maxTokens": 131072
+    }
+  ],
+  "source": "openclaw extensions/minimax/provider-catalog.ts + packages/ai/src/env-api-keys.ts (minimax-cn)"
+}

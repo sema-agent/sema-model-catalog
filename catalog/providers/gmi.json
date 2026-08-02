@@ -1,0 +1,20 @@
+{
+  "id": "gmi",
+  "name": "GMI Cloud",
+  "baseUrl": "https://api.gmi-serving.com/v1",
+  "api": "openai-completions",
+  "authEnv": "GMI_API_KEY",
+  "models": [
+    {
+      "id": "zai-org/GLM-5.1-FP8",
+      "contextWindow": 202752,
+      "maxTokens": 65536
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "contextWindow": 163840,
+      "maxTokens": 65536
+    }
+  ],
+  "source": "openclaw extensions/gmi/models.ts + extensions/gmi/provider-catalog.ts"
+}

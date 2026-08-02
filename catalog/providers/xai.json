@@ -1,0 +1,28 @@
+{
+  "id": "xai",
+  "name": "xAI (Grok)",
+  "baseUrl": "https://api.x.ai/v1",
+  "api": "openai-completions",
+  "authEnv": "XAI_API_KEY",
+  "consoleUrl": "https://console.x.ai/",
+  "models": [
+    {
+      "id": "grok-4.3",
+      "contextWindow": 1000000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "grok-4",
+      "contextWindow": 256000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "grok-4-fast",
+      "contextWindow": 2000000,
+      "maxTokens": 30000,
+      "cheapHint": true
+    }
+  ],
+  "note": "openclaw's xai transport is openai-responses; the same /v1 baseUrl serves OpenAI-compatible chat completions per xAI docs — needs one live smoke before shipping.",
+  "source": "openclaw extensions/xai/provider-catalog.ts + extensions/xai/model-definitions.ts"
+}

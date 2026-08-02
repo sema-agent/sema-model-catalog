@@ -1,0 +1,23 @@
+{
+  "id": "nvidia",
+  "name": "NVIDIA NIM",
+  "baseUrl": "https://integrate.api.nvidia.com/v1",
+  "api": "openai-completions",
+  "authEnv": "NVIDIA_API_KEY",
+  "consoleUrl": "https://build.nvidia.com/",
+  "models": [
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "contextWindow": 1000000,
+      "maxTokens": 16384
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "contextWindow": 1048576,
+      "maxTokens": 8192
+    }
+  ],
+  "modelViaFamily": true,
+  "note": "openclaw loads featured models dynamically from assets.ngc.nvidia.com; the above are its static fallback.",
+  "source": "openclaw extensions/nvidia/provider-catalog.ts"
+}

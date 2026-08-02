@@ -1,0 +1,31 @@
+{
+  "id": "moonshot",
+  "name": "Moonshot (Global .ai)",
+  "baseUrl": "https://api.moonshot.ai/v1",
+  "api": "openai-completions",
+  "authEnv": "MOONSHOT_API_KEY",
+  "consoleUrl": "https://platform.moonshot.ai/console/api-keys",
+  "models": [
+    {
+      "id": "kimi-k2.6",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2.5",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2-thinking",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    }
+  ],
+  "source": "openclaw extensions/moonshot/openclaw.plugin.json + scripts/lib/official-external-provider-catalog.json (moonshot-native baseUrls)"
+}

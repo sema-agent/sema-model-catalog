@@ -1,0 +1,1212 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-02T17:49:16.546Z",
+  "providers": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "baseUrl": "https://api.anthropic.com",
+      "api": "anthropic-messages",
+      "authEnv": "ANTHROPIC_API_KEY",
+      "consoleUrl": "https://console.anthropic.com/settings/keys",
+      "signupUrl": "https://console.anthropic.com/",
+      "models": [
+        {
+          "id": "claude-fable-5",
+          "contextWindow": 200000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "claude-opus-4-8",
+          "contextWindow": 200000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "claude-sonnet-5",
+          "contextWindow": 200000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "maxTokens": 64000,
+          "cheapHint": true
+        },
+        {
+          "id": "claude-opus-4-7",
+          "contextWindow": 200000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "maxTokens": 64000
+        }
+      ],
+      "note": "openclaw lists claude-fable-5/claude-opus-4-8 at 1M ctx / 128k out (requires context-1m beta header); kept sema's conservative 200k/64k for existing ids. openclaw also honors ANTHROPIC_OAUTH_TOKEN before ANTHROPIC_API_KEY.",
+      "source": "openclaw extensions/anthropic/register.runtime.ts + packages/ai/src/providers/anthropic.ts + packages/ai/src/env-api-keys.ts"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "baseUrl": "https://api.openai.com/v1",
+      "api": "openai-completions",
+      "authEnv": "OPENAI_API_KEY",
+      "consoleUrl": "https://platform.openai.com/api-keys",
+      "signupUrl": "https://platform.openai.com/signup",
+      "models": [
+        {
+          "id": "gpt-5.5",
+          "contextWindow": 400000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "gpt-5.2",
+          "contextWindow": 400000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "gpt-5.2-mini",
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "cheapHint": true
+        },
+        {
+          "id": "gpt-5.5-pro",
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "gpt-5.4",
+          "contextWindow": 272000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "gpt-5.4-mini",
+          "contextWindow": 400000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "gpt-5.4-nano",
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "cheapHint": true
+        },
+        {
+          "id": "gpt-5.3-codex",
+          "contextWindow": 400000,
+          "maxTokens": 128000
+        }
+      ],
+      "note": "openclaw's default openai transport is openai-responses; the same baseUrl serves chat completions, which sema uses. openclaw lists gpt-5.5 at 1M ctx; kept sema's 400k for the existing id.",
+      "source": "openclaw extensions/openai/openclaw.plugin.json + extensions/openai/base-url.ts + packages/ai/src/providers/openai-completions.ts"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "api": "openai-completions",
+      "authEnv": "DEEPSEEK_API_KEY",
+      "consoleUrl": "https://platform.deepseek.com/api_keys",
+      "signupUrl": "https://platform.deepseek.com/sign_up",
+      "models": [
+        {
+          "id": "deepseek-v4-pro",
+          "contextWindow": 1000000,
+          "maxTokens": 384000
+        },
+        {
+          "id": "deepseek-v4-flash",
+          "contextWindow": 1000000,
+          "maxTokens": 384000,
+          "cheapHint": true
+        },
+        {
+          "id": "deepseek-chat",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        },
+        {
+          "id": "deepseek-reasoner",
+          "contextWindow": 131072,
+          "maxTokens": 65536
+        }
+      ],
+      "source": "openclaw extensions/deepseek/provider-catalog.ts + src/model-catalog/provider-index/openclaw-provider-index.ts"
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen (DashScope)",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "api": "openai-completions",
+      "authEnv": "DASHSCOPE_API_KEY",
+      "consoleUrl": "https://bailian.console.aliyun.com/",
+      "models": [
+        {
+          "id": "qwen3.5-plus",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "qwen3.5-flash",
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "cheapHint": true
+        },
+        {
+          "id": "qwen3-coder-plus",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "qwen3.6-plus",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "qwen3-max-2026-01-23",
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        },
+        {
+          "id": "qwen3-coder-next",
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        }
+      ],
+      "note": "openclaw also lists coding-plan endpoints coding.dashscope.aliyuncs.com/v1 (CN) and coding-intl.dashscope.aliyuncs.com/v1 (intl), plus portal.qwen.ai/v1 (OAuth). openclaw env order: QWEN_API_KEY, MODELSTUDIO_API_KEY, DASHSCOPE_API_KEY.",
+      "source": "openclaw extensions/qwen/provider-catalog.ts + extensions/qwen/models.ts + scripts/lib/official-external-provider-catalog.json"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi (Moonshot CN)",
+      "baseUrl": "https://api.moonshot.cn/v1",
+      "api": "openai-completions",
+      "authEnv": "MOONSHOT_API_KEY",
+      "consoleUrl": "https://platform.moonshot.cn/console/api-keys",
+      "models": [
+        {
+          "id": "kimi-k3",
+          "contextWindow": 256000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "kimi-k2.6",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2.7-code",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2.5",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2-thinking",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2-turbo",
+          "contextWindow": 256000,
+          "maxTokens": 16384
+        }
+      ],
+      "note": "openclaw accepts MOONSHOT_API_KEY then KIMI_API_KEY.",
+      "source": "openclaw extensions/moonshot/openclaw.plugin.json + src/model-catalog/provider-index/openclaw-provider-index.ts + packages/ai/src/env-api-keys.ts"
+    },
+    {
+      "id": "glm",
+      "name": "GLM (Zhipu CN)",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "api": "openai-completions",
+      "authEnv": "ZHIPU_API_KEY",
+      "consoleUrl": "https://open.bigmodel.cn/usercenter/apikeys",
+      "models": [
+        {
+          "id": "glm-5.2",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        {
+          "id": "glm-5.1",
+          "contextWindow": 202800,
+          "maxTokens": 131100
+        },
+        {
+          "id": "glm-5",
+          "contextWindow": 202800,
+          "maxTokens": 131100
+        },
+        {
+          "id": "glm-4.7-flash",
+          "contextWindow": 200000,
+          "maxTokens": 131072,
+          "cheapHint": true
+        },
+        {
+          "id": "glm-5-turbo",
+          "contextWindow": 202800,
+          "maxTokens": 131100
+        },
+        {
+          "id": "glm-4.7",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        },
+        {
+          "id": "glm-4.6",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        }
+      ],
+      "note": "openclaw's zai plugin also exposes coding-plan endpoint open.bigmodel.cn/api/coding/paas/v4 for GLM Coding Plan CN.",
+      "source": "openclaw extensions/zai/model-definitions.ts + extensions/zai/openclaw.plugin.json"
+    },
+    {
+      "id": "zai",
+      "name": "Z.AI (GLM Global)",
+      "baseUrl": "https://api.z.ai/api/paas/v4",
+      "api": "openai-completions",
+      "authEnv": "ZAI_API_KEY",
+      "consoleUrl": "https://z.ai/manage-apikey/apikey-list",
+      "models": [
+        {
+          "id": "glm-5.2",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        {
+          "id": "glm-5.1",
+          "contextWindow": 202800,
+          "maxTokens": 131100
+        },
+        {
+          "id": "glm-5",
+          "contextWindow": 202800,
+          "maxTokens": 131100
+        },
+        {
+          "id": "glm-5-turbo",
+          "contextWindow": 202800,
+          "maxTokens": 131100
+        },
+        {
+          "id": "glm-4.7",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        },
+        {
+          "id": "glm-4.7-flash",
+          "contextWindow": 200000,
+          "maxTokens": 131072,
+          "cheapHint": true
+        }
+      ],
+      "note": "coding-plan endpoint: https://api.z.ai/api/coding/paas/v4. openclaw also accepts Z_AI_API_KEY.",
+      "source": "openclaw extensions/zai/model-definitions.ts + scripts/lib/official-external-provider-catalog.json (zai entry)"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax (Global)",
+      "baseUrl": "https://api.minimax.io/anthropic",
+      "api": "anthropic-messages",
+      "authEnv": "MINIMAX_API_KEY",
+      "consoleUrl": "https://platform.minimax.io/",
+      "models": [
+        {
+          "id": "MiniMax-M3",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        {
+          "id": "MiniMax-M2.7",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        },
+        {
+          "id": "MiniMax-M2.7-highspeed",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        }
+      ],
+      "note": "openclaw env order: MINIMAX_CODE_PLAN_KEY, MINIMAX_CODING_API_KEY, MINIMAX_API_KEY, MINIMAX_OAUTH_TOKEN.",
+      "source": "openclaw extensions/minimax/provider-catalog.ts + extensions/minimax/provider-models.ts"
+    },
+    {
+      "id": "minimax-cn",
+      "name": "MiniMax (CN)",
+      "baseUrl": "https://api.minimaxi.com/anthropic",
+      "api": "anthropic-messages",
+      "authEnv": "MINIMAX_CN_API_KEY",
+      "consoleUrl": "https://platform.minimaxi.com/",
+      "models": [
+        {
+          "id": "MiniMax-M3",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        {
+          "id": "MiniMax-M2.7",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        }
+      ],
+      "source": "openclaw extensions/minimax/provider-catalog.ts + packages/ai/src/env-api-keys.ts (minimax-cn)"
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot (Global .ai)",
+      "baseUrl": "https://api.moonshot.ai/v1",
+      "api": "openai-completions",
+      "authEnv": "MOONSHOT_API_KEY",
+      "consoleUrl": "https://platform.moonshot.ai/console/api-keys",
+      "models": [
+        {
+          "id": "kimi-k2.6",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2.7-code",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2.5",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "kimi-k2-thinking",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        }
+      ],
+      "source": "openclaw extensions/moonshot/openclaw.plugin.json + scripts/lib/official-external-provider-catalog.json (moonshot-native baseUrls)"
+    },
+    {
+      "id": "stepfun",
+      "name": "StepFun (Global)",
+      "baseUrl": "https://api.stepfun.ai/v1",
+      "api": "openai-completions",
+      "authEnv": "STEPFUN_API_KEY",
+      "models": [
+        {
+          "id": "step-3.5-flash",
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        }
+      ],
+      "note": "Step Plan (subscription) endpoints: api.stepfun.ai/step_plan/v1 and api.stepfun.com/step_plan/v1 with model step-3.5-flash-2603.",
+      "source": "openclaw extensions/stepfun/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
+    },
+    {
+      "id": "qianfan",
+      "name": "Qianfan (Baidu)",
+      "baseUrl": "https://qianfan.baidubce.com/v2",
+      "api": "openai-completions",
+      "authEnv": "QIANFAN_API_KEY",
+      "consoleUrl": "https://console.bce.baidu.com/qianfan/",
+      "models": [
+        {
+          "id": "ernie-5.0-thinking-preview",
+          "contextWindow": 119000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "deepseek-v3.2",
+          "contextWindow": 98304,
+          "maxTokens": 32768
+        }
+      ],
+      "source": "openclaw extensions/qianfan/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
+    },
+    {
+      "id": "volcengine",
+      "name": "Volcengine Ark (Doubao)",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "api": "openai-completions",
+      "authEnv": "VOLCANO_ENGINE_API_KEY",
+      "consoleUrl": "https://console.volcengine.com/ark",
+      "models": [
+        {
+          "id": "doubao-seed-code-preview-251028",
+          "contextWindow": 256000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "doubao-seed-1-8-251228",
+          "contextWindow": 256000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "kimi-k2-5-260127",
+          "contextWindow": 256000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "glm-4-7-251222",
+          "contextWindow": 200000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "deepseek-v3-2-251201",
+          "contextWindow": 128000,
+          "maxTokens": 4096
+        }
+      ],
+      "note": "coding-plan variant: https://ark.cn-beijing.volces.com/api/coding/v3 (models ark-code-latest, doubao-seed-code, glm-4.7, kimi-k2-thinking, kimi-k2.5).",
+      "source": "openclaw extensions/volcengine/models.ts + extensions/volcengine/openclaw.plugin.json"
+    },
+    {
+      "id": "tencent-tokenhub",
+      "name": "Tencent TokenHub",
+      "baseUrl": "https://tokenhub.tencentmaas.com/v1",
+      "api": "openai-completions",
+      "authEnv": "TOKENHUB_API_KEY",
+      "models": [
+        {
+          "id": "hy3-preview",
+          "contextWindow": 256000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "hy3",
+          "contextWindow": 256000,
+          "maxTokens": 64000
+        }
+      ],
+      "source": "openclaw extensions/tencent/models.ts + scripts/lib/official-external-provider-catalog.json"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi MiMo",
+      "baseUrl": "https://api.xiaomimimo.com/v1",
+      "api": "openai-completions",
+      "authEnv": "XIAOMI_API_KEY",
+      "models": [
+        {
+          "id": "mimo-v2-pro",
+          "contextWindow": 1048576,
+          "maxTokens": 32000
+        },
+        {
+          "id": "mimo-v2-flash",
+          "contextWindow": 262144,
+          "maxTokens": 8192,
+          "cheapHint": true
+        },
+        {
+          "id": "mimo-v2-omni",
+          "contextWindow": 262144,
+          "maxTokens": 32000
+        }
+      ],
+      "note": "token-plan variant: https://token-plan-sgp.xiaomimimo.com/v1 (XIAOMI_TOKEN_PLAN_SGP_API_KEY; models mimo-v2.5-pro / mimo-v2.5 at 1048576/131072).",
+      "source": "openclaw extensions/xiaomi/openclaw.plugin.json + packages/ai/src/env-api-keys.ts"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "api": "openai-completions",
+      "authEnv": "OPENROUTER_API_KEY",
+      "consoleUrl": "https://openrouter.ai/keys",
+      "signupUrl": "https://openrouter.ai/",
+      "models": [
+        {
+          "id": "openrouter/auto",
+          "contextWindow": 200000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "moonshotai/kimi-k2.6",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        }
+      ],
+      "modelViaFamily": true,
+      "source": "openclaw extensions/openrouter/provider-catalog.ts + extensions/openrouter/models.ts"
+    },
+    {
+      "id": "xai",
+      "name": "xAI (Grok)",
+      "baseUrl": "https://api.x.ai/v1",
+      "api": "openai-completions",
+      "authEnv": "XAI_API_KEY",
+      "consoleUrl": "https://console.x.ai/",
+      "models": [
+        {
+          "id": "grok-4.3",
+          "contextWindow": 1000000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "grok-4",
+          "contextWindow": 256000,
+          "maxTokens": 64000
+        },
+        {
+          "id": "grok-4-fast",
+          "contextWindow": 2000000,
+          "maxTokens": 30000,
+          "cheapHint": true
+        }
+      ],
+      "note": "openclaw's xai transport is openai-responses; the same /v1 baseUrl serves OpenAI-compatible chat completions per xAI docs — needs one live smoke before shipping.",
+      "source": "openclaw extensions/xai/provider-catalog.ts + extensions/xai/model-definitions.ts"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "api": "openai-completions",
+      "authEnv": "MISTRAL_API_KEY",
+      "consoleUrl": "https://console.mistral.ai/api-keys",
+      "models": [
+        {
+          "id": "mistral-large-latest",
+          "contextWindow": 262144,
+          "maxTokens": 16384
+        },
+        {
+          "id": "devstral-medium-latest",
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        },
+        {
+          "id": "codestral-latest",
+          "contextWindow": 256000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "mistral-medium-2508",
+          "contextWindow": 262144,
+          "maxTokens": 8192
+        },
+        {
+          "id": "mistral-small-latest",
+          "contextWindow": 128000,
+          "maxTokens": 16384,
+          "cheapHint": true
+        }
+      ],
+      "note": "openclaw extension catalog declares openai-completions; packages/ai also has a native mistral-conversations transport (not needed for /v1 chat completions).",
+      "source": "openclaw extensions/mistral/provider-catalog.ts + packages/ai/src/providers/mistral.ts"
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "api": "openai-completions",
+      "authEnv": "GROQ_API_KEY",
+      "consoleUrl": "https://console.groq.com/keys",
+      "models": [
+        {
+          "id": "groq/compound",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        },
+        {
+          "id": "qwen/qwen3-32b",
+          "contextWindow": 131072,
+          "maxTokens": 8192,
+          "cheapHint": true
+        }
+      ],
+      "source": "openclaw extensions/groq/index.ts + extensions/groq/openclaw.plugin.json"
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "baseUrl": "https://api.together.xyz/v1",
+      "api": "openai-completions",
+      "authEnv": "TOGETHER_API_KEY",
+      "consoleUrl": "https://api.together.xyz/settings/api-keys",
+      "models": [
+        {
+          "id": "moonshotai/Kimi-K2.6",
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Pro",
+          "contextWindow": 512000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "zai-org/GLM-5.1",
+          "contextWindow": 202752,
+          "maxTokens": 8192
+        },
+        {
+          "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        }
+      ],
+      "source": "openclaw extensions/together/models.ts + extensions/together/provider-catalog.ts"
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks",
+      "baseUrl": "https://api.fireworks.ai/inference/v1",
+      "api": "openai-completions",
+      "authEnv": "FIREWORKS_API_KEY",
+      "consoleUrl": "https://fireworks.ai/account/api-keys",
+      "models": [
+        {
+          "id": "accounts/fireworks/models/kimi-k2p6",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "accounts/fireworks/routers/kimi-k2p5-turbo",
+          "contextWindow": 256000,
+          "maxTokens": 256000
+        }
+      ],
+      "source": "openclaw extensions/fireworks/provider-catalog.ts + extensions/fireworks/openclaw.plugin.json"
+    },
+    {
+      "id": "arcee",
+      "name": "Arcee AI",
+      "baseUrl": "https://api.arcee.ai/api/v1",
+      "api": "openai-completions",
+      "authEnv": "ARCEEAI_API_KEY",
+      "models": [
+        {
+          "id": "trinity-large-thinking",
+          "contextWindow": 262144,
+          "maxTokens": 80000
+        },
+        {
+          "id": "trinity-large-preview",
+          "contextWindow": 131072,
+          "maxTokens": 16384
+        },
+        {
+          "id": "trinity-mini",
+          "contextWindow": 131072,
+          "maxTokens": 80000,
+          "cheapHint": true
+        }
+      ],
+      "source": "openclaw extensions/arcee/models.ts + extensions/arcee/provider-catalog.ts"
+    },
+    {
+      "id": "byteplus",
+      "name": "BytePlus Ark",
+      "baseUrl": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "api": "openai-completions",
+      "authEnv": "BYTEPLUS_API_KEY",
+      "consoleUrl": "https://console.byteplus.com/",
+      "models": [
+        {
+          "id": "seed-1-8-251228",
+          "contextWindow": 256000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "kimi-k2-5-260127",
+          "contextWindow": 256000,
+          "maxTokens": 32768
+        },
+        {
+          "id": "glm-4-7-251222",
+          "contextWindow": 200000,
+          "maxTokens": 4096
+        }
+      ],
+      "note": "coding-plan variant: https://ark.ap-southeast.bytepluses.com/api/coding/v3.",
+      "source": "openclaw extensions/byteplus/models.ts + extensions/byteplus/openclaw.plugin.json"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "baseUrl": "https://api.cerebras.ai/v1",
+      "api": "openai-completions",
+      "authEnv": "CEREBRAS_API_KEY",
+      "consoleUrl": "https://cloud.cerebras.ai/",
+      "models": [
+        {
+          "id": "zai-glm-4.7",
+          "contextWindow": 128000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "gpt-oss-120b",
+          "contextWindow": 128000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "qwen-3-235b-a22b-instruct",
+          "contextWindow": 128000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "llama3.1-8b",
+          "contextWindow": 128000,
+          "maxTokens": 8192,
+          "cheapHint": true
+        }
+      ],
+      "source": "openclaw extensions/cerebras/models.ts + extensions/cerebras/provider-catalog.ts"
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "baseUrl": "https://llm.chutes.ai/v1",
+      "api": "openai-completions",
+      "authEnv": "CHUTES_API_KEY",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V3",
+          "contextWindow": 163840,
+          "maxTokens": 163840
+        },
+        {
+          "id": "zai-org/GLM-4.7-TEE",
+          "contextWindow": 202752,
+          "maxTokens": 65535
+        },
+        {
+          "id": "Qwen/Qwen3-32B",
+          "contextWindow": 40960,
+          "maxTokens": 40960
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw hardcodes 45+ models; listed 3 representatives, rest addressed via family.",
+      "source": "openclaw extensions/chutes/models.ts + extensions/chutes/provider-catalog.ts"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "baseUrl": "https://api.cohere.ai/compatibility/v1",
+      "api": "openai-completions",
+      "authEnv": "COHERE_API_KEY",
+      "consoleUrl": "https://dashboard.cohere.com/api-keys",
+      "models": [
+        {
+          "id": "command-a-03-2025",
+          "contextWindow": 256000,
+          "maxTokens": 8000
+        }
+      ],
+      "source": "openclaw extensions/cohere/models.ts + extensions/cohere/provider-catalog.ts"
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "baseUrl": "https://api.deepinfra.com/v1/openai",
+      "api": "openai-completions",
+      "authEnv": "DEEPINFRA_API_KEY",
+      "consoleUrl": "https://deepinfra.com/dash/api_keys",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Flash",
+          "contextWindow": 1048576,
+          "maxTokens": 1048576
+        },
+        {
+          "id": "zai-org/GLM-5.1",
+          "contextWindow": 202752,
+          "maxTokens": 202752
+        },
+        {
+          "id": "moonshotai/Kimi-K2.5",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M2.5",
+          "contextWindow": 196608,
+          "maxTokens": 196608
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw discovers models dynamically from /v1/openai/models; the above are its static fallback.",
+      "source": "openclaw extensions/deepinfra/provider-models.ts + extensions/deepinfra/provider-catalog.ts"
+    },
+    {
+      "id": "gmi",
+      "name": "GMI Cloud",
+      "baseUrl": "https://api.gmi-serving.com/v1",
+      "api": "openai-completions",
+      "authEnv": "GMI_API_KEY",
+      "models": [
+        {
+          "id": "zai-org/GLM-5.1-FP8",
+          "contextWindow": 202752,
+          "maxTokens": 65536
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V3.2",
+          "contextWindow": 163840,
+          "maxTokens": 65536
+        }
+      ],
+      "source": "openclaw extensions/gmi/models.ts + extensions/gmi/provider-catalog.ts"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face (Router)",
+      "baseUrl": "https://router.huggingface.co/v1",
+      "api": "openai-completions",
+      "authEnv": "HF_TOKEN",
+      "consoleUrl": "https://huggingface.co/settings/tokens",
+      "signupUrl": "https://huggingface.co/join",
+      "models": [
+        {
+          "id": "deepseek-ai/DeepSeek-V3.1",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        },
+        {
+          "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "contextWindow": 131072,
+          "maxTokens": 8192
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw also accepts HUGGINGFACE_HUB_TOKEN.",
+      "source": "openclaw extensions/huggingface/models.ts + extensions/huggingface/provider-catalog.ts"
+    },
+    {
+      "id": "kilocode",
+      "name": "Kilo Gateway",
+      "baseUrl": "https://api.kilo.ai/api/gateway/",
+      "api": "openai-completions",
+      "authEnv": "KILOCODE_API_KEY",
+      "models": [],
+      "modelViaFamily": true,
+      "note": "openclaw fetches models dynamically; fallback model kilo/auto (1000000/128000).",
+      "source": "openclaw extensions/kilocode/provider-catalog.ts + extensions/kilocode/onboard.ts"
+    },
+    {
+      "id": "kimi-coding",
+      "name": "Kimi Coding (subscription)",
+      "baseUrl": "https://api.kimi.com/coding/",
+      "api": "anthropic-messages",
+      "authEnv": "KIMI_API_KEY",
+      "models": [
+        {
+          "id": "kimi-for-coding",
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        },
+        {
+          "id": "kimi-code",
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        },
+        {
+          "id": "k2p5",
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        }
+      ],
+      "note": "openclaw also accepts KIMICODE_API_KEY.",
+      "source": "openclaw extensions/kimi-coding/provider-catalog.ts + packages/ai/src/env-api-keys.ts"
+    },
+    {
+      "id": "litellm",
+      "name": "LiteLLM (self-hosted proxy)",
+      "baseUrl": "http://localhost:4000",
+      "api": "openai-completions",
+      "authEnv": "LITELLM_API_KEY",
+      "models": [],
+      "modelViaFamily": true,
+      "source": "openclaw extensions/litellm/provider-catalog.ts + extensions/litellm/onboard.ts"
+    },
+    {
+      "id": "lmstudio",
+      "name": "LM Studio (local)",
+      "baseUrl": "http://localhost:1234/v1",
+      "api": "openai-completions",
+      "authEnv": "LM_API_TOKEN",
+      "models": [],
+      "modelViaFamily": true,
+      "note": "models discovered at runtime from /api/models.",
+      "source": "openclaw extensions/lmstudio/src/setup.ts + extensions/lmstudio/src/defaults.ts"
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "baseUrl": "https://api.novita.ai/openai/v1",
+      "api": "openai-completions",
+      "authEnv": "NOVITA_API_KEY",
+      "models": [
+        {
+          "id": "moonshotai/kimi-k2.5",
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        },
+        {
+          "id": "minimax/minimax-m2.7",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        }
+      ],
+      "source": "openclaw extensions/novita/models.ts + extensions/novita/provider-catalog.ts"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "api": "openai-completions",
+      "authEnv": "NVIDIA_API_KEY",
+      "consoleUrl": "https://build.nvidia.com/",
+      "models": [
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "contextWindow": 1000000,
+          "maxTokens": 16384
+        },
+        {
+          "id": "nvidia/nemotron-3-super-120b-a12b",
+          "contextWindow": 1048576,
+          "maxTokens": 8192
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw loads featured models dynamically from assets.ngc.nvidia.com; the above are its static fallback.",
+      "source": "openclaw extensions/nvidia/provider-catalog.ts"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama (local)",
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "api": "openai-completions",
+      "authEnv": "OLLAMA_API_KEY",
+      "models": [],
+      "modelViaFamily": true,
+      "note": "openclaw uses Ollama's native API at http://127.0.0.1:11434 (discovery via /api/tags); Ollama's documented OpenAI-compatible endpoint is /v1, which sema can use directly. Cloud variant https://ollama.com falls back to openai-completions in openclaw too.",
+      "source": "openclaw extensions/ollama/src/defaults.ts + extensions/ollama/api.ts (baseUrl /v1 suffix is Ollama's documented OpenAI-compat path, not from openclaw code)"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode Zen",
+      "baseUrl": "https://opencode.ai/zen/v1",
+      "api": "openai-completions",
+      "authEnv": "OPENCODE_API_KEY",
+      "models": [],
+      "modelViaFamily": true,
+      "note": "48+ models with mixed wire formats (openai-completions / anthropic-messages / google-generative-ai per model); anthropic-format base is https://opencode.ai/zen. Also accepts OPENCODE_ZEN_API_KEY.",
+      "source": "openclaw extensions/opencode/provider-catalog.ts"
+    },
+    {
+      "id": "opencode-go",
+      "name": "OpenCode Go",
+      "baseUrl": "https://opencode.ai/zen/go/v1",
+      "api": "openai-completions",
+      "authEnv": "OPENCODE_API_KEY",
+      "models": [
+        {
+          "id": "deepseek-v4-pro",
+          "contextWindow": 1000000,
+          "maxTokens": 384000
+        },
+        {
+          "id": "kimi-k2.6",
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        },
+        {
+          "id": "glm-5.2",
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        },
+        {
+          "id": "minimax-m3",
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        },
+        {
+          "id": "qwen3.7-max",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "20 hardcoded models, api varies per model (openai-completions vs anthropic-messages, anthropic base https://opencode.ai/zen/go); listed 5 openai-side representatives.",
+      "source": "openclaw extensions/opencode-go/provider-catalog.ts"
+    },
+    {
+      "id": "qwen-intl",
+      "name": "Qwen (DashScope Intl)",
+      "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "api": "openai-completions",
+      "authEnv": "DASHSCOPE_API_KEY",
+      "models": [
+        {
+          "id": "qwen3.5-plus",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "qwen3.6-plus",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "qwen3-coder-plus",
+          "contextWindow": 1000000,
+          "maxTokens": 65536
+        }
+      ],
+      "source": "openclaw extensions/qwen/provider-catalog.ts (standard-api-key intl endpoint) + scripts/lib/official-external-provider-catalog.json"
+    },
+    {
+      "id": "sglang",
+      "name": "SGLang (local)",
+      "baseUrl": "http://127.0.0.1:30000/v1",
+      "api": "openai-completions",
+      "authEnv": "SGLANG_API_KEY",
+      "models": [],
+      "modelViaFamily": true,
+      "note": "models discovered at runtime from /v1/models.",
+      "source": "openclaw extensions/sglang/defaults.ts + extensions/sglang/models.ts"
+    },
+    {
+      "id": "stepfun-cn",
+      "name": "StepFun (CN)",
+      "baseUrl": "https://api.stepfun.com/v1",
+      "api": "openai-completions",
+      "authEnv": "STEPFUN_API_KEY",
+      "consoleUrl": "https://platform.stepfun.com/",
+      "models": [
+        {
+          "id": "step-3.5-flash",
+          "contextWindow": 262144,
+          "maxTokens": 65536
+        }
+      ],
+      "source": "openclaw extensions/stepfun/provider-catalog.ts"
+    },
+    {
+      "id": "synthetic",
+      "name": "Synthetic",
+      "baseUrl": "https://api.synthetic.new/anthropic",
+      "api": "anthropic-messages",
+      "authEnv": "SYNTHETIC_API_KEY",
+      "models": [
+        {
+          "id": "hf:MiniMaxAI/MiniMax-M2.5",
+          "contextWindow": 192000,
+          "maxTokens": 65536
+        },
+        {
+          "id": "hf:moonshotai/Kimi-K2.5",
+          "contextWindow": 256000,
+          "maxTokens": 8192
+        },
+        {
+          "id": "hf:zai-org/GLM-5",
+          "contextWindow": 256000,
+          "maxTokens": 128000
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw hardcodes 21 models; listed 3 representatives.",
+      "source": "openclaw extensions/synthetic/models.ts + extensions/synthetic/provider-catalog.ts"
+    },
+    {
+      "id": "tencent-tokenplan",
+      "name": "Tencent TokenPlan",
+      "baseUrl": "https://api.lkeap.cloud.tencent.com/plan/v3",
+      "api": "openai-completions",
+      "authEnv": "TOKENPLAN_API_KEY",
+      "models": [
+        {
+          "id": "hy3",
+          "contextWindow": 256000,
+          "maxTokens": 64000
+        }
+      ],
+      "source": "openclaw extensions/tencent/models.ts + scripts/lib/official-external-provider-catalog.json"
+    },
+    {
+      "id": "venice",
+      "name": "Venice AI",
+      "baseUrl": "https://api.venice.ai/api/v1",
+      "api": "openai-completions",
+      "authEnv": "VENICE_API_KEY",
+      "models": [
+        {
+          "id": "llama-3.3-70b",
+          "contextWindow": 128000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "qwen3-235b-a22b-instruct-2507",
+          "contextWindow": 128000,
+          "maxTokens": 16384
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw discovers models dynamically from /models; the above are from its static fallback.",
+      "source": "openclaw extensions/venice/models.ts + extensions/venice/provider-catalog.ts"
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "baseUrl": "https://ai-gateway.vercel.sh",
+      "api": "anthropic-messages",
+      "authEnv": "AI_GATEWAY_API_KEY",
+      "consoleUrl": "https://vercel.com/dashboard",
+      "models": [
+        {
+          "id": "anthropic/claude-opus-4.6",
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "openai/gpt-5.4",
+          "contextWindow": 200000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "moonshotai/kimi-k2.6",
+          "contextWindow": 262144,
+          "maxTokens": 262144
+        }
+      ],
+      "modelViaFamily": true,
+      "note": "openclaw drives this gateway over anthropic-messages wire format.",
+      "source": "openclaw extensions/vercel-ai-gateway/provider-catalog.ts + extensions/vercel-ai-gateway/models.ts"
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM (local)",
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "api": "openai-completions",
+      "authEnv": "VLLM_API_KEY",
+      "models": [],
+      "modelViaFamily": true,
+      "note": "models discovered at runtime from /v1/models.",
+      "source": "openclaw extensions/vllm/defaults.ts + extensions/vllm/models.ts"
+    }
+  ]
+}

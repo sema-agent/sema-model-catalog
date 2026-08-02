@@ -1,0 +1,27 @@
+{
+  "id": "chutes",
+  "name": "Chutes",
+  "baseUrl": "https://llm.chutes.ai/v1",
+  "api": "openai-completions",
+  "authEnv": "CHUTES_API_KEY",
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-V3",
+      "contextWindow": 163840,
+      "maxTokens": 163840
+    },
+    {
+      "id": "zai-org/GLM-4.7-TEE",
+      "contextWindow": 202752,
+      "maxTokens": 65535
+    },
+    {
+      "id": "Qwen/Qwen3-32B",
+      "contextWindow": 40960,
+      "maxTokens": 40960
+    }
+  ],
+  "modelViaFamily": true,
+  "note": "openclaw hardcodes 45+ models; listed 3 representatives, rest addressed via family.",
+  "source": "openclaw extensions/chutes/models.ts + extensions/chutes/provider-catalog.ts"
+}

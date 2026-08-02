@@ -1,0 +1,11 @@
+{
+  "id": "lmstudio",
+  "name": "LM Studio (local)",
+  "baseUrl": "http://localhost:1234/v1",
+  "api": "openai-completions",
+  "authEnv": "LM_API_TOKEN",
+  "models": [],
+  "modelViaFamily": true,
+  "note": "models discovered at runtime from /api/models.",
+  "source": "openclaw extensions/lmstudio/src/setup.ts + extensions/lmstudio/src/defaults.ts"
+}

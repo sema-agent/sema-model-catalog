@@ -1,0 +1,27 @@
+{
+  "id": "synthetic",
+  "name": "Synthetic",
+  "baseUrl": "https://api.synthetic.new/anthropic",
+  "api": "anthropic-messages",
+  "authEnv": "SYNTHETIC_API_KEY",
+  "models": [
+    {
+      "id": "hf:MiniMaxAI/MiniMax-M2.5",
+      "contextWindow": 192000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "hf:moonshotai/Kimi-K2.5",
+      "contextWindow": 256000,
+      "maxTokens": 8192
+    },
+    {
+      "id": "hf:zai-org/GLM-5",
+      "contextWindow": 256000,
+      "maxTokens": 128000
+    }
+  ],
+  "modelViaFamily": true,
+  "note": "openclaw hardcodes 21 models; listed 3 representatives.",
+  "source": "openclaw extensions/synthetic/models.ts + extensions/synthetic/provider-catalog.ts"
+}

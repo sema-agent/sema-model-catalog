@@ -1,0 +1,26 @@
+{
+  "id": "arcee",
+  "name": "Arcee AI",
+  "baseUrl": "https://api.arcee.ai/api/v1",
+  "api": "openai-completions",
+  "authEnv": "ARCEEAI_API_KEY",
+  "models": [
+    {
+      "id": "trinity-large-thinking",
+      "contextWindow": 262144,
+      "maxTokens": 80000
+    },
+    {
+      "id": "trinity-large-preview",
+      "contextWindow": 131072,
+      "maxTokens": 16384
+    },
+    {
+      "id": "trinity-mini",
+      "contextWindow": 131072,
+      "maxTokens": 80000,
+      "cheapHint": true
+    }
+  ],
+  "source": "openclaw extensions/arcee/models.ts + extensions/arcee/provider-catalog.ts"
+}

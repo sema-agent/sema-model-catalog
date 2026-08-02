@@ -1,0 +1,42 @@
+{
+  "id": "kimi",
+  "name": "Kimi (Moonshot CN)",
+  "baseUrl": "https://api.moonshot.cn/v1",
+  "api": "openai-completions",
+  "authEnv": "MOONSHOT_API_KEY",
+  "consoleUrl": "https://platform.moonshot.cn/console/api-keys",
+  "models": [
+    {
+      "id": "kimi-k3",
+      "contextWindow": 256000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "kimi-k2.6",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2.5",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2-thinking",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k2-turbo",
+      "contextWindow": 256000,
+      "maxTokens": 16384
+    }
+  ],
+  "note": "openclaw accepts MOONSHOT_API_KEY then KIMI_API_KEY.",
+  "source": "openclaw extensions/moonshot/openclaw.plugin.json + src/model-catalog/provider-index/openclaw-provider-index.ts + packages/ai/src/env-api-keys.ts"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "openai",
+  "name": "OpenAI",
+  "baseUrl": "https://api.openai.com/v1",
+  "api": "openai-completions",
+  "authEnv": "OPENAI_API_KEY",
+  "consoleUrl": "https://platform.openai.com/api-keys",
+  "signupUrl": "https://platform.openai.com/signup",
+  "models": [
+    {
+      "id": "gpt-5.5",
+      "contextWindow": 400000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.2",
+      "contextWindow": 400000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.2-mini",
+      "contextWindow": 400000,
+      "maxTokens": 128000,
+      "cheapHint": true
+    },
+    {
+      "id": "gpt-5.5-pro",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.4",
+      "contextWindow": 272000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.4-mini",
+      "contextWindow": 400000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.4-nano",
+      "contextWindow": 400000,
+      "maxTokens": 128000,
+      "cheapHint": true
+    },
+    {
+      "id": "gpt-5.3-codex",
+      "contextWindow": 400000,
+      "maxTokens": 128000
+    }
+  ],
+  "note": "openclaw's default openai transport is openai-responses; the same baseUrl serves chat completions, which sema uses. openclaw lists gpt-5.5 at 1M ctx; kept sema's 400k for the existing id.",
+  "source": "openclaw extensions/openai/openclaw.plugin.json + extensions/openai/base-url.ts + packages/ai/src/providers/openai-completions.ts"
+}

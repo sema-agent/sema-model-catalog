@@ -1,0 +1,16 @@
+{
+  "id": "cohere",
+  "name": "Cohere",
+  "baseUrl": "https://api.cohere.ai/compatibility/v1",
+  "api": "openai-completions",
+  "authEnv": "COHERE_API_KEY",
+  "consoleUrl": "https://dashboard.cohere.com/api-keys",
+  "models": [
+    {
+      "id": "command-a-03-2025",
+      "contextWindow": 256000,
+      "maxTokens": 8000
+    }
+  ],
+  "source": "openclaw extensions/cohere/models.ts + extensions/cohere/provider-catalog.ts"
+}

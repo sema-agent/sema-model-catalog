@@ -1,0 +1,31 @@
+{
+  "id": "together",
+  "name": "Together AI",
+  "baseUrl": "https://api.together.xyz/v1",
+  "api": "openai-completions",
+  "authEnv": "TOGETHER_API_KEY",
+  "consoleUrl": "https://api.together.xyz/settings/api-keys",
+  "models": [
+    {
+      "id": "moonshotai/Kimi-K2.6",
+      "contextWindow": 262144,
+      "maxTokens": 32768
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "contextWindow": 512000,
+      "maxTokens": 8192
+    },
+    {
+      "id": "zai-org/GLM-5.1",
+      "contextWindow": 202752,
+      "maxTokens": 8192
+    },
+    {
+      "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "contextWindow": 131072,
+      "maxTokens": 8192
+    }
+  ],
+  "source": "openclaw extensions/together/models.ts + extensions/together/provider-catalog.ts"
+}

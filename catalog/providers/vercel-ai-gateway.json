@@ -1,0 +1,28 @@
+{
+  "id": "vercel-ai-gateway",
+  "name": "Vercel AI Gateway",
+  "baseUrl": "https://ai-gateway.vercel.sh",
+  "api": "anthropic-messages",
+  "authEnv": "AI_GATEWAY_API_KEY",
+  "consoleUrl": "https://vercel.com/dashboard",
+  "models": [
+    {
+      "id": "anthropic/claude-opus-4.6",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "openai/gpt-5.4",
+      "contextWindow": 200000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    }
+  ],
+  "modelViaFamily": true,
+  "note": "openclaw drives this gateway over anthropic-messages wire format.",
+  "source": "openclaw extensions/vercel-ai-gateway/provider-catalog.ts + extensions/vercel-ai-gateway/models.ts"
+}

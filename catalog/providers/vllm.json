@@ -1,0 +1,11 @@
+{
+  "id": "vllm",
+  "name": "vLLM (local)",
+  "baseUrl": "http://127.0.0.1:8000/v1",
+  "api": "openai-completions",
+  "authEnv": "VLLM_API_KEY",
+  "models": [],
+  "modelViaFamily": true,
+  "note": "models discovered at runtime from /v1/models.",
+  "source": "openclaw extensions/vllm/defaults.ts + extensions/vllm/models.ts"
+}
