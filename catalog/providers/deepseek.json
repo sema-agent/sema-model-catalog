@@ -15,11 +15,6 @@
     {
       "id": "deepseek-flash",
       "contextWindow": 1000000,
-      "maxTokens": 384000
-    },
-    {
-      "id": "deepseek-v4-flash",
-      "contextWindow": 1000000,
       "maxTokens": 384000,
       "cheapHint": true
     }
