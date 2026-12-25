@@ -20,7 +20,33 @@
       "contextWindow": 131072,
       "maxTokens": 80000,
       "cheapHint": true
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "moonshotai/kimi-k3",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "zai-org/glm-5.3",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "zai-org/glm-5.3-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "contextWindow": 1000000,
+      "maxTokens": 384000
     }
   ],
-  "source": "openclaw extensions/arcee/models.ts + extensions/arcee/provider-catalog.ts"
+  "note": "models.dev marks trinity-large-thinking as deprecated; Arcee still documents all three Trinity models.",
+  "source": "models: https://docs.arcee.ai/policies/third-party-models-policy + https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-large-thinking + https://models.dev/api.json (limits) (retrieved 2026-12-25); endpoint: openclaw extensions/arcee/models.ts + extensions/arcee/provider-catalog.ts"
 }

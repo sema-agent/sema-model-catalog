@@ -7,21 +7,26 @@
   "consoleUrl": "https://platform.minimax.io/",
   "models": [
     {
+      "id": "MiniMax-M4",
+      "contextWindow": 1000000,
+      "maxTokens": 262144
+    },
+    {
+      "id": "MiniMax-M4-Highspeed",
+      "contextWindow": 1000000,
+      "maxTokens": 262144
+    },
+    {
+      "id": "MiniMax-M3.1-Flash",
+      "contextWindow": 1000000,
+      "maxTokens": 524288
+    },
+    {
       "id": "MiniMax-M3",
       "contextWindow": 1000000,
-      "maxTokens": 131072
-    },
-    {
-      "id": "MiniMax-M2.7",
-      "contextWindow": 204800,
-      "maxTokens": 131072
-    },
-    {
-      "id": "MiniMax-M2.7-highspeed",
-      "contextWindow": 204800,
-      "maxTokens": 131072
+      "maxTokens": 524288
     }
   ],
   "note": "openclaw env order: MINIMAX_CODE_PLAN_KEY, MINIMAX_CODING_API_KEY, MINIMAX_API_KEY, MINIMAX_OAUTH_TOKEN.",
-  "source": "openclaw extensions/minimax/provider-catalog.ts + extensions/minimax/provider-models.ts"
+  "source": "models: https://platform.minimax.io/docs/guides/text-models-matrix + https://platform.minimax.io/docs/faq/models (retrieved 2026-12-25); endpoint: openclaw extensions/minimax/provider-catalog.ts + extensions/minimax/provider-models.ts"
 }

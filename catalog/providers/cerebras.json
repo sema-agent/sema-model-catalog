@@ -7,26 +7,21 @@
   "consoleUrl": "https://cloud.cerebras.ai/",
   "models": [
     {
-      "id": "zai-glm-4.7",
-      "contextWindow": 128000,
-      "maxTokens": 8192
-    },
-    {
       "id": "gpt-oss-120b",
-      "contextWindow": 128000,
-      "maxTokens": 8192
+      "contextWindow": 131072,
+      "maxTokens": 40960
     },
     {
-      "id": "qwen-3-235b-a22b-instruct",
-      "contextWindow": 128000,
-      "maxTokens": 8192
+      "id": "qwen-3.8-27b",
+      "contextWindow": 131072,
+      "maxTokens": 40960
     },
     {
-      "id": "llama3.1-8b",
-      "contextWindow": 128000,
-      "maxTokens": 8192,
-      "cheapHint": true
+      "id": "inkling-2-small",
+      "contextWindow": 262144,
+      "maxTokens": 40960
     }
   ],
-  "source": "openclaw extensions/cerebras/models.ts + extensions/cerebras/provider-catalog.ts"
+  "note": "Limits are the paid-tier values; the free tier is lower (64k context, 32k output). inkling-2-small is a preview model.",
+  "source": "models: https://inference-docs.cerebras.ai/models/overview + https://api.cerebras.ai/public/v1/models + https://inference-docs.cerebras.ai/support/deprecation (retrieved 2026-12-25); endpoint: openclaw extensions/cerebras/models.ts + extensions/cerebras/provider-catalog.ts"
 }

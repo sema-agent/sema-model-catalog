@@ -7,6 +7,21 @@
   "consoleUrl": "https://platform.moonshot.ai/console/api-keys",
   "models": [
     {
+      "id": "kimi-k3.1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "kimi-k3.1-pro-highspeed",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "kimi-k3",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
       "id": "kimi-k2.6",
       "contextWindow": 262144,
       "maxTokens": 262144
@@ -15,17 +30,8 @@
       "id": "kimi-k2.7-code",
       "contextWindow": 262144,
       "maxTokens": 262144
-    },
-    {
-      "id": "kimi-k2.5",
-      "contextWindow": 262144,
-      "maxTokens": 262144
-    },
-    {
-      "id": "kimi-k2-thinking",
-      "contextWindow": 262144,
-      "maxTokens": 262144
     }
   ],
-  "source": "openclaw extensions/moonshot/openclaw.plugin.json + scripts/lib/official-external-provider-catalog.json (moonshot-native baseUrls)"
+  "note": "kimi-k2.6 and kimi-k2.7-code are only available to accounts registered before 2026-11-01; Moonshot expects to shut them down in late December 2026.",
+  "source": "models: https://platform.kimi.ai/docs/models + https://platform.kimi.ai/docs/api/models-overview + https://models.dev/api.json (limits) (retrieved 2026-12-25); endpoint: openclaw extensions/moonshot/openclaw.plugin.json + scripts/lib/official-external-provider-catalog.json (moonshot-native baseUrls)"
 }

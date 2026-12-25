@@ -6,15 +6,51 @@
   "authEnv": "NOVITA_API_KEY",
   "models": [
     {
-      "id": "moonshotai/kimi-k2.5",
-      "contextWindow": 262144,
-      "maxTokens": 65536
+      "id": "zai-org/glm-5.4",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
+    },
+    {
+      "id": "zai-org/glm-5.3-flash",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "contextWindow": 1048576,
+      "maxTokens": 393216
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "contextWindow": 1048576,
+      "maxTokens": 393216
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "stepfun/step-5",
+      "contextWindow": 1000000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "tencent/hy4",
+      "contextWindow": 1000000,
+      "maxTokens": 64000
     },
     {
       "id": "minimax/minimax-m2.7",
-      "contextWindow": 1000000,
-      "maxTokens": 65536
+      "contextWindow": 204800,
+      "maxTokens": 131072
     }
   ],
-  "source": "openclaw extensions/novita/models.ts + extensions/novita/provider-catalog.ts"
+  "note": "minimax/minimax-m2.7 is listed by models.dev but no longer by the public /v1/models listing.",
+  "source": "models: https://api.novita.ai/openai/v1/models + https://models.dev/api.json (minimax-m2.7) (retrieved 2026-12-25); endpoint: openclaw extensions/novita/models.ts + extensions/novita/provider-catalog.ts"
 }

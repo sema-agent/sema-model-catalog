@@ -13,21 +13,17 @@
       "maxTokens": 384000
     },
     {
+      "id": "deepseek-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 384000
+    },
+    {
       "id": "deepseek-v4-flash",
       "contextWindow": 1000000,
       "maxTokens": 384000,
       "cheapHint": true
-    },
-    {
-      "id": "deepseek-chat",
-      "contextWindow": 131072,
-      "maxTokens": 8192
-    },
-    {
-      "id": "deepseek-reasoner",
-      "contextWindow": 131072,
-      "maxTokens": 65536
     }
   ],
-  "source": "openclaw extensions/deepseek/provider-catalog.ts + src/model-catalog/provider-index/openclaw-provider-index.ts"
+  "note": "deepseek-v4-flash is a legacy name still accepted by the API and served by the current deepseek-flash model.",
+  "source": "models: https://api-docs.deepseek.com/quick_start/pricing + https://api-docs.deepseek.com/updates (retrieved 2026-12-25); endpoint: openclaw extensions/deepseek/provider-catalog.ts + src/model-catalog/provider-index/openclaw-provider-index.ts"
 }

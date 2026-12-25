@@ -6,22 +6,32 @@
   "authEnv": "CHUTES_API_KEY",
   "models": [
     {
-      "id": "deepseek-ai/DeepSeek-V3",
-      "contextWindow": 163840,
-      "maxTokens": 163840
+      "id": "zai-org/GLM-5.4",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
     },
     {
-      "id": "zai-org/GLM-4.7-TEE",
-      "contextWindow": 202752,
+      "id": "moonshotai/Kimi-K3-TEE",
+      "contextWindow": 1048576,
       "maxTokens": 65535
     },
     {
-      "id": "Qwen/Qwen3-32B",
-      "contextWindow": 40960,
-      "maxTokens": 40960
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "contextWindow": 1000000,
+      "maxTokens": 393216
+    },
+    {
+      "id": "Qwen/Qwen4-Max",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B-TEE",
+      "contextWindow": 1048576,
+      "maxTokens": 65536
     }
   ],
   "modelViaFamily": true,
-  "note": "openclaw hardcodes 45+ models; listed 3 representatives, rest addressed via family.",
-  "source": "openclaw extensions/chutes/models.ts + extensions/chutes/provider-catalog.ts"
+  "note": "The gateway lists 30+ models; listed 5 representatives, rest addressed via family.",
+  "source": "models: https://llm.chutes.ai/v1/models (retrieved 2026-12-25); endpoint: openclaw extensions/chutes/models.ts + extensions/chutes/provider-catalog.ts"
 }

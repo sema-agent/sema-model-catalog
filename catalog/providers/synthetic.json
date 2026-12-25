@@ -6,22 +6,42 @@
   "authEnv": "SYNTHETIC_API_KEY",
   "models": [
     {
-      "id": "hf:MiniMaxAI/MiniMax-M2.5",
-      "contextWindow": 192000,
+      "id": "hf:moonshotai/Kimi-K3.1-Pro",
+      "contextWindow": 524288,
       "maxTokens": 65536
     },
     {
-      "id": "hf:moonshotai/Kimi-K2.5",
-      "contextWindow": 256000,
-      "maxTokens": 8192
+      "id": "hf:zai-org/GLM-5.3",
+      "contextWindow": 524288,
+      "maxTokens": 65536
     },
     {
-      "id": "hf:zai-org/GLM-5",
-      "contextWindow": 256000,
-      "maxTokens": 128000
+      "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "contextWindow": 524288,
+      "maxTokens": 65536
+    },
+    {
+      "id": "hf:zai-org/GLM-5.3-Flash",
+      "contextWindow": 524288,
+      "maxTokens": 65536
+    },
+    {
+      "id": "hf:Qwen/Qwen3.8-27B",
+      "contextWindow": 262144,
+      "maxTokens": 65536
+    },
+    {
+      "id": "hf:openai/gpt-oss-120b",
+      "contextWindow": 131072,
+      "maxTokens": 65536
+    },
+    {
+      "id": "hf:zai-org/GLM-4.7-Flash",
+      "contextWindow": 196608,
+      "maxTokens": 65536
     }
   ],
   "modelViaFamily": true,
-  "note": "openclaw hardcodes 21 models; listed 3 representatives.",
-  "source": "openclaw extensions/synthetic/models.ts + extensions/synthetic/provider-catalog.ts"
+  "note": "The service rotates models; unlisted ids may return 404.",
+  "source": "models: https://api.synthetic.new/openai/v1/models (retrieved 2026-12-25); endpoint: openclaw extensions/synthetic/models.ts + extensions/synthetic/provider-catalog.ts"
 }

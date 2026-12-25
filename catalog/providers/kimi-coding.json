@@ -7,20 +7,30 @@
   "models": [
     {
       "id": "kimi-for-coding",
-      "contextWindow": 262144,
+      "contextWindow": 1048576,
       "maxTokens": 32768
     },
     {
-      "id": "kimi-code",
-      "contextWindow": 262144,
-      "maxTokens": 32768
+      "id": "k3.2-flash",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
     },
     {
-      "id": "k2p5",
+      "id": "k3.1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "k3.1-pro-highspeed",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "kimi-for-coding-highspeed",
       "contextWindow": 262144,
       "maxTokens": 32768
     }
   ],
-  "note": "openclaw also accepts KIMICODE_API_KEY.",
-  "source": "openclaw extensions/kimi-coding/provider-catalog.ts + packages/ai/src/env-api-keys.ts"
+  "note": "Model access and the 1M context depend on the membership plan. openclaw also accepts KIMICODE_API_KEY.",
+  "source": "models: https://www.kimi.com/code/docs/en/kimi-code/models.html + https://models.dev/api.json (maxTokens) (retrieved 2026-12-25); endpoint: openclaw extensions/kimi-coding/provider-catalog.ts + packages/ai/src/env-api-keys.ts"
 }

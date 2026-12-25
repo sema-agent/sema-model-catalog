@@ -7,15 +7,35 @@
   "consoleUrl": "https://fireworks.ai/account/api-keys",
   "models": [
     {
-      "id": "accounts/fireworks/models/kimi-k2p6",
-      "contextWindow": 262144,
+      "id": "accounts/fireworks/models/kimi-k3p1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "accounts/fireworks/models/qwen4-max",
+      "contextWindow": 1048573,
       "maxTokens": 262144
     },
     {
-      "id": "accounts/fireworks/routers/kimi-k2p5-turbo",
-      "contextWindow": 256000,
-      "maxTokens": 256000
+      "id": "accounts/fireworks/models/glm-5p3",
+      "contextWindow": 1048573,
+      "maxTokens": 131072
+    },
+    {
+      "id": "accounts/fireworks/models/minimax-m4",
+      "contextWindow": 1048576,
+      "maxTokens": 262144
+    },
+    {
+      "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "contextWindow": 1048576,
+      "maxTokens": 384000
+    },
+    {
+      "id": "accounts/fireworks/models/glm-5p3-flash",
+      "contextWindow": 1048573,
+      "maxTokens": 131072
     }
   ],
-  "source": "openclaw extensions/fireworks/provider-catalog.ts + extensions/fireworks/openclaw.plugin.json"
+  "source": "models: https://docs.fireworks.ai/serverless/pricing + https://docs.fireworks.ai/updates/changelog + https://models.dev/api.json (limits) (retrieved 2026-12-25); endpoint: openclaw extensions/fireworks/provider-catalog.ts + extensions/fireworks/openclaw.plugin.json"
 }

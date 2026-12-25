@@ -8,8 +8,63 @@
   "signupUrl": "https://platform.openai.com/signup",
   "models": [
     {
+      "id": "gpt-6.3-astra",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6-astra",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6-sol",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-6-luna",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "contextWindow": 1050000,
+      "maxTokens": 128000
+    },
+    {
       "id": "gpt-5.5",
-      "contextWindow": 400000,
+      "contextWindow": 1050000,
       "maxTokens": 128000
     },
     {
@@ -18,19 +73,13 @@
       "maxTokens": 128000
     },
     {
-      "id": "gpt-5.2-mini",
-      "contextWindow": 400000,
-      "maxTokens": 128000,
-      "cheapHint": true
-    },
-    {
       "id": "gpt-5.5-pro",
-      "contextWindow": 1000000,
+      "contextWindow": 1050000,
       "maxTokens": 128000
     },
     {
       "id": "gpt-5.4",
-      "contextWindow": 272000,
+      "contextWindow": 1050000,
       "maxTokens": 128000
     },
     {
@@ -50,6 +99,6 @@
       "maxTokens": 128000
     }
   ],
-  "note": "openclaw's default openai transport is openai-responses; the same baseUrl serves chat completions, which sema uses. openclaw lists gpt-5.5 at 1M ctx; kept sema's 400k for the existing id.",
-  "source": "openclaw extensions/openai/openclaw.plugin.json + extensions/openai/base-url.ts + packages/ai/src/providers/openai-completions.ts"
+  "note": "openclaw's default openai transport is openai-responses; the same baseUrl serves chat completions, which sema uses. Per OpenAI's model pages, gpt-5.5-pro and gpt-5.3-codex are not served over chat completions, and gpt-6-sol / gpt-6-luna accept function calling there only with reasoning_effort none. gpt-5.4-nano and gpt-5.3-codex shut down on 2027-04-01.",
+  "source": "models: https://developers.openai.com/api/docs/models/all + https://developers.openai.com/api/docs/models/<id> + https://developers.openai.com/api/docs/deprecations (retrieved 2026-12-25); endpoint: openclaw extensions/openai/openclaw.plugin.json + extensions/openai/base-url.ts + packages/ai/src/providers/openai-completions.ts"
 }

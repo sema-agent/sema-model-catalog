@@ -6,15 +6,20 @@
   "authEnv": "TOKENHUB_API_KEY",
   "models": [
     {
-      "id": "hy3-preview",
-      "contextWindow": 256000,
-      "maxTokens": 64000
+      "id": "hy4",
+      "contextWindow": 1048576,
+      "maxTokens": 65536
+    },
+    {
+      "id": "hy4-flash",
+      "contextWindow": 1048576,
+      "maxTokens": 65536
     },
     {
       "id": "hy3",
       "contextWindow": 256000,
-      "maxTokens": 64000
+      "maxTokens": 128000
     }
   ],
-  "source": "openclaw extensions/tencent/models.ts + scripts/lib/official-external-provider-catalog.json"
+  "source": "models: https://cloud.tencent.com/document/product/1823/130051 + https://models.dev/api.json (exact limits) (retrieved 2026-12-25); endpoint: openclaw extensions/tencent/models.ts + scripts/lib/official-external-provider-catalog.json"
 }

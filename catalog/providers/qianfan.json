@@ -7,15 +7,40 @@
   "consoleUrl": "https://console.bce.baidu.com/qianfan/",
   "models": [
     {
-      "id": "ernie-5.0-thinking-preview",
-      "contextWindow": 119000,
-      "maxTokens": 64000
+      "id": "ernie-5.5-flash-preview",
+      "contextWindow": 1000000,
+      "maxTokens": 1000000
     },
     {
-      "id": "deepseek-v3.2",
-      "contextWindow": 98304,
-      "maxTokens": 32768
+      "id": "ernie-5.1",
+      "contextWindow": 128000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "contextWindow": 1000000,
+      "maxTokens": 393216
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "contextWindow": 1000000,
+      "maxTokens": 393216
+    },
+    {
+      "id": "glm-5.4",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "glm-5.3-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "minimax-m4",
+      "contextWindow": 1000000,
+      "maxTokens": 262144
     }
   ],
-  "source": "openclaw extensions/qianfan/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
+  "source": "models: https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j (retrieved 2026-12-25); endpoint: openclaw extensions/qianfan/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
 }

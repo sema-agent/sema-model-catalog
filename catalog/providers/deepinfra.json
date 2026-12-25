@@ -7,27 +7,47 @@
   "consoleUrl": "https://deepinfra.com/dash/api_keys",
   "models": [
     {
-      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "id": "zai-org/GLM-5.4",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "zai-org/GLM-5.3-Flash",
       "contextWindow": 1048576,
-      "maxTokens": 1048576
+      "maxTokens": 131072
     },
     {
-      "id": "zai-org/GLM-5.1",
-      "contextWindow": 202752,
-      "maxTokens": 202752
+      "id": "moonshotai/Kimi-K3.1-Pro",
+      "contextWindow": 1048576,
+      "maxTokens": 943718
     },
     {
-      "id": "moonshotai/Kimi-K2.5",
-      "contextWindow": 262144,
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "contextWindow": 1048576,
+      "maxTokens": 384000
+    },
+    {
+      "id": "Qwen/Qwen4-Max",
+      "contextWindow": 1000000,
       "maxTokens": 262144
     },
     {
-      "id": "MiniMaxAI/MiniMax-M2.5",
-      "contextWindow": 196608,
-      "maxTokens": 196608
+      "id": "tencent/Hy4",
+      "contextWindow": 1048576,
+      "maxTokens": 65536
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M3",
+      "contextWindow": 524288,
+      "maxTokens": 131072
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "contextWindow": 1048576,
+      "maxTokens": 384000
     }
   ],
   "modelViaFamily": true,
-  "note": "openclaw discovers models dynamically from /v1/openai/models; the above are its static fallback.",
-  "source": "openclaw extensions/deepinfra/provider-models.ts + extensions/deepinfra/provider-catalog.ts"
+  "note": "openclaw discovers models dynamically from /v1/openai/models; that listing echoes the context size as max_tokens, so maxTokens comes from models.dev.",
+  "source": "models: https://api.deepinfra.com/v1/openai/models + https://models.dev/api.json (maxTokens) (retrieved 2026-12-25); endpoint: openclaw extensions/deepinfra/provider-models.ts + extensions/deepinfra/provider-catalog.ts"
 }

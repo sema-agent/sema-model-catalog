@@ -6,6 +6,26 @@
   "authEnv": "DASHSCOPE_API_KEY",
   "models": [
     {
+      "id": "qwen4-max",
+      "contextWindow": 1000000,
+      "maxTokens": 262144
+    },
+    {
+      "id": "qwen3.8-max",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "qwen3.8-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "qwen3.7-plus",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
       "id": "qwen3.5-plus",
       "contextWindow": 1000000,
       "maxTokens": 65536
@@ -14,12 +34,8 @@
       "id": "qwen3.6-plus",
       "contextWindow": 1000000,
       "maxTokens": 65536
-    },
-    {
-      "id": "qwen3-coder-plus",
-      "contextWindow": 1000000,
-      "maxTokens": 65536
     }
   ],
-  "source": "openclaw extensions/qwen/provider-catalog.ts (standard-api-key intl endpoint) + scripts/lib/official-external-provider-catalog.json"
+  "note": "Alibaba retires qwen3.5-plus on 2027-01-19.",
+  "source": "models: https://www.alibabacloud.com/help/en/model-studio/models + https://www.alibabacloud.com/help/en/model-studio/model-depreciation + https://models.dev/api.json (limits) (retrieved 2026-12-25); endpoint: openclaw extensions/qwen/provider-catalog.ts (standard-api-key intl endpoint) + scripts/lib/official-external-provider-catalog.json"
 }

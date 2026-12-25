@@ -11,27 +11,62 @@
       "maxTokens": 384000
     },
     {
-      "id": "kimi-k2.6",
-      "contextWindow": 262144,
-      "maxTokens": 65536
-    },
-    {
-      "id": "glm-5.2",
-      "contextWindow": 1000000,
-      "maxTokens": 131072
-    },
-    {
       "id": "minimax-m3",
-      "contextWindow": 204800,
+      "contextWindow": 1000000,
       "maxTokens": 131072
     },
     {
-      "id": "qwen3.7-max",
+      "id": "kimi-k3.1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "glm-5.4",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "glm-5.3-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 384000
+    },
+    {
+      "id": "minimax-m4",
+      "contextWindow": 1000000,
+      "maxTokens": 262144
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 524288
+    },
+    {
+      "id": "step-5",
       "contextWindow": 1000000,
       "maxTokens": 65536
+    },
+    {
+      "id": "hy4",
+      "contextWindow": 1048576,
+      "maxTokens": 65536
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
     }
   ],
   "modelViaFamily": true,
-  "note": "20 hardcoded models, api varies per model (openai-completions vs anthropic-messages, anthropic base https://opencode.ai/zen/go); listed 5 openai-side representatives.",
-  "source": "openclaw extensions/opencode-go/provider-catalog.ts"
+  "note": "api varies per model (openai-completions vs anthropic-messages, anthropic base https://opencode.ai/zen/go); listed openai-side representatives. The current listing serves minimax-m3 over the messages api only.",
+  "source": "models: https://opencode.ai/zen/go/v1/models (retrieved 2026-12-25); endpoint: openclaw extensions/opencode-go/provider-catalog.ts"
 }

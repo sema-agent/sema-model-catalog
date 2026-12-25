@@ -7,21 +7,21 @@
   "consoleUrl": "https://console.groq.com/keys",
   "models": [
     {
-      "id": "groq/compound",
-      "contextWindow": 131072,
-      "maxTokens": 8192
-    },
-    {
       "id": "openai/gpt-oss-120b",
       "contextWindow": 131072,
-      "maxTokens": 8192
+      "maxTokens": 65536
     },
     {
-      "id": "qwen/qwen3-32b",
+      "id": "openai/gpt-oss-20b",
       "contextWindow": 131072,
-      "maxTokens": 8192,
-      "cheapHint": true
+      "maxTokens": 65536
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "contextWindow": 131072,
+      "maxTokens": 16384
     }
   ],
-  "source": "openclaw extensions/groq/index.ts + extensions/groq/openclaw.plugin.json"
+  "note": "qwen/qwen3.8-27b is a preview model.",
+  "source": "models: https://console.groq.com/docs/models + https://console.groq.com/docs/deprecations (retrieved 2026-12-25); endpoint: openclaw extensions/groq/index.ts + extensions/groq/openclaw.plugin.json"
 }

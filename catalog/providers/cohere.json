@@ -7,10 +7,25 @@
   "consoleUrl": "https://dashboard.cohere.com/api-keys",
   "models": [
     {
+      "id": "command-a-plus-05-2026",
+      "contextWindow": 128000,
+      "maxTokens": 64000
+    },
+    {
+      "id": "command-a-reasoning-08-2025",
+      "contextWindow": 256000,
+      "maxTokens": 32000
+    },
+    {
+      "id": "north-mini-code-1.0",
+      "contextWindow": 256000,
+      "maxTokens": 64000
+    },
+    {
       "id": "command-a-03-2025",
       "contextWindow": 256000,
       "maxTokens": 8000
     }
   ],
-  "source": "openclaw extensions/cohere/models.ts + extensions/cohere/provider-catalog.ts"
+  "source": "models: https://docs.cohere.com/docs/models (retrieved 2026-12-25); endpoint: openclaw extensions/cohere/models.ts + extensions/cohere/provider-catalog.ts"
 }

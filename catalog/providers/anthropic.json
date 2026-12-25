@@ -8,19 +8,59 @@
   "signupUrl": "https://console.anthropic.com/",
   "models": [
     {
+      "id": "claude-opus-5-6",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-fable-5-2",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-opus-5-5",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-fable-5-1",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
+      "id": "claude-opus-5",
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
+    {
       "id": "claude-fable-5",
-      "contextWindow": 200000,
-      "maxTokens": 64000
+      "contextWindow": 1000000,
+      "maxTokens": 128000
     },
     {
       "id": "claude-opus-4-8",
-      "contextWindow": 200000,
-      "maxTokens": 64000
+      "contextWindow": 1000000,
+      "maxTokens": 128000
     },
     {
       "id": "claude-sonnet-5",
-      "contextWindow": 200000,
-      "maxTokens": 64000
+      "contextWindow": 1000000,
+      "maxTokens": 128000
     },
     {
       "id": "claude-haiku-4-5",
@@ -30,20 +70,20 @@
     },
     {
       "id": "claude-opus-4-7",
-      "contextWindow": 200000,
-      "maxTokens": 64000
+      "contextWindow": 1000000,
+      "maxTokens": 128000
     },
     {
       "id": "claude-sonnet-4-6",
-      "contextWindow": 200000,
-      "maxTokens": 64000
+      "contextWindow": 1000000,
+      "maxTokens": 128000
     },
     {
       "id": "claude-opus-4-6",
-      "contextWindow": 200000,
-      "maxTokens": 64000
+      "contextWindow": 1000000,
+      "maxTokens": 128000
     }
   ],
-  "note": "openclaw lists claude-fable-5/claude-opus-4-8 at 1M ctx / 128k out (requires context-1m beta header); kept sema's conservative 200k/64k for existing ids. openclaw also honors ANTHROPIC_OAUTH_TOKEN before ANTHROPIC_API_KEY.",
-  "source": "openclaw extensions/anthropic/register.runtime.ts + packages/ai/src/providers/anthropic.ts + packages/ai/src/env-api-keys.ts"
+  "note": "1M context and 128k output are the published standard limits for the 4.6 generation and later. openclaw also honors ANTHROPIC_OAUTH_TOKEN before ANTHROPIC_API_KEY.",
+  "source": "models: https://platform.claude.com/docs/en/about-claude/models/overview + https://platform.claude.com/docs/en/about-claude/model-deprecations (retrieved 2026-12-25); endpoint: openclaw extensions/anthropic/register.runtime.ts + packages/ai/src/providers/anthropic.ts + packages/ai/src/env-api-keys.ts"
 }

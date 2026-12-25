@@ -8,16 +8,31 @@
   "models": [
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "contextWindow": 1000000,
-      "maxTokens": 16384
-    },
-    {
-      "id": "nvidia/nemotron-3-super-120b-a12b",
       "contextWindow": 1048576,
       "maxTokens": 8192
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "contextWindow": 1048576,
+      "maxTokens": 8192
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "contextWindow": 1048576,
+      "maxTokens": 65536
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "contextWindow": 1000000,
+      "maxTokens": 131072
+    },
+    {
+      "id": "minimaxai/minimax-m3.1-flash",
+      "contextWindow": 262144,
+      "maxTokens": 262144
     }
   ],
   "modelViaFamily": true,
-  "note": "openclaw loads featured models dynamically from assets.ngc.nvidia.com; the above are its static fallback.",
-  "source": "openclaw extensions/nvidia/provider-catalog.ts"
+  "note": "openclaw loads featured models dynamically from assets.ngc.nvidia.com; the two nemotron rows use that file's limits (models.dev lists larger outputs: 65536 and 131072), the rest use models.dev.",
+  "source": "models: https://integrate.api.nvidia.com/v1/models + https://assets.ngc.nvidia.com/products/api-catalog/featured-models.json + https://models.dev/api.json (retrieved 2026-12-25); endpoint: openclaw extensions/nvidia/provider-catalog.ts"
 }

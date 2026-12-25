@@ -7,31 +7,56 @@
   "consoleUrl": "https://console.volcengine.com/ark",
   "models": [
     {
-      "id": "doubao-seed-code-preview-251028",
-      "contextWindow": 256000,
-      "maxTokens": 4096
+      "id": "doubao-seed-evolving",
+      "contextWindow": 1048576,
+      "maxTokens": 262144
     },
     {
-      "id": "doubao-seed-1-8-251228",
-      "contextWindow": 256000,
-      "maxTokens": 4096
+      "id": "doubao-seed-2-2-turbo-261215",
+      "contextWindow": 1048576,
+      "maxTokens": 262144
     },
     {
-      "id": "kimi-k2-5-260127",
-      "contextWindow": 256000,
-      "maxTokens": 4096
+      "id": "doubao-seed-2-1-pro-260915",
+      "contextWindow": 1048576,
+      "maxTokens": 262144
     },
     {
-      "id": "glm-4-7-251222",
-      "contextWindow": 200000,
-      "maxTokens": 4096
+      "id": "doubao-seed-2-1-lite-260915",
+      "contextWindow": 1048576,
+      "maxTokens": 262144
     },
     {
-      "id": "deepseek-v3-2-251201",
-      "contextWindow": 128000,
-      "maxTokens": 4096
+      "id": "doubao-seed-2-1-turbo-260628",
+      "contextWindow": 262144,
+      "maxTokens": 262144
+    },
+    {
+      "id": "kimi-k3-1-pro-261024",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576
+    },
+    {
+      "id": "glm-5-4-261123",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
+    },
+    {
+      "id": "glm-5-3-flash-260828",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
+    },
+    {
+      "id": "deepseek-v4-1-flash-261214",
+      "contextWindow": 1048576,
+      "maxTokens": 393216
+    },
+    {
+      "id": "deepseek-v4-pro-ga-260813",
+      "contextWindow": 1048576,
+      "maxTokens": 393216
     }
   ],
   "note": "coding-plan variant: https://ark.cn-beijing.volces.com/api/coding/v3 (models ark-code-latest, doubao-seed-code, glm-4.7, kimi-k2-thinking, kimi-k2.5).",
-  "source": "openclaw extensions/volcengine/models.ts + extensions/volcengine/openclaw.plugin.json"
+  "source": "models: https://docs.volcengine.com/docs/82379/1330310 + https://docs.volcengine.com/docs/82379/1350667 (retrieved 2026-12-25); endpoint: openclaw extensions/volcengine/models.ts + extensions/volcengine/openclaw.plugin.json"
 }

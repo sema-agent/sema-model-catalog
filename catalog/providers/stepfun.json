@@ -6,11 +6,21 @@
   "authEnv": "STEPFUN_API_KEY",
   "models": [
     {
+      "id": "step-5",
+      "contextWindow": 1000000,
+      "maxTokens": 65536
+    },
+    {
+      "id": "step-3.7-flash",
+      "contextWindow": 256000,
+      "maxTokens": 256000
+    },
+    {
       "id": "step-3.5-flash",
       "contextWindow": 262144,
       "maxTokens": 65536
     }
   ],
   "note": "Step Plan (subscription) endpoints: api.stepfun.ai/step_plan/v1 and api.stepfun.com/step_plan/v1 with model step-3.5-flash-2603.",
-  "source": "openclaw extensions/stepfun/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
+  "source": "models: https://platform.stepfun.ai/docs/en/guides/models/overview + https://platform.stepfun.ai/docs/en/guides/models/step-5 + https://models.dev/api.json (step-3.7-flash limits) (retrieved 2026-12-25); endpoint: openclaw extensions/stepfun/provider-catalog.ts + scripts/lib/official-external-provider-catalog.json"
 }

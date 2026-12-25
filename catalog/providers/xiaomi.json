@@ -6,22 +6,22 @@
   "authEnv": "XIAOMI_API_KEY",
   "models": [
     {
-      "id": "mimo-v2-pro",
+      "id": "mimo-v2.6-pro",
       "contextWindow": 1048576,
-      "maxTokens": 32000
+      "maxTokens": 131072
     },
     {
-      "id": "mimo-v2-flash",
-      "contextWindow": 262144,
-      "maxTokens": 8192,
+      "id": "mimo-v2.6-flash",
+      "contextWindow": 1048576,
+      "maxTokens": 131072,
       "cheapHint": true
     },
     {
-      "id": "mimo-v2-omni",
-      "contextWindow": 262144,
-      "maxTokens": 32000
+      "id": "mimo-v2.6-pro-ultraspeed",
+      "contextWindow": 1048576,
+      "maxTokens": 131072
     }
   ],
-  "note": "token-plan variant: https://token-plan-sgp.xiaomimimo.com/v1 (XIAOMI_TOKEN_PLAN_SGP_API_KEY; models mimo-v2.5-pro / mimo-v2.5 at 1048576/131072).",
-  "source": "openclaw extensions/xiaomi/openclaw.plugin.json + packages/ai/src/env-api-keys.ts"
+  "note": "token-plan variant: https://token-plan-sgp.xiaomimimo.com/v1 (XIAOMI_TOKEN_PLAN_SGP_API_KEY; same mimo-v2.6 model ids).",
+  "source": "models: https://mimo.mi.com/docs/en-US/price/pay-as-you-go + https://mimo.mi.com/docs/en-US/updates/deprecate + https://models.dev/api.json (limits) (retrieved 2026-12-25); endpoint: openclaw extensions/xiaomi/openclaw.plugin.json + packages/ai/src/env-api-keys.ts"
 }
