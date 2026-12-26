@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.25 48" width="335.25" height="48" fill="#f3f4f6" role="img">
+  <title>Sema Agent</title>
+  <g transform="scale(.75) translate(4 0)">
+  <path fill-rule="evenodd" d="M58 12H26A20 20 0 1 0 44.3303 24H34.9443A12 12 0 1 1 26 20H54Z"/>
+  <path fill="#5b8cff" d="M21 32a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"/>
+  <path transform="translate(69.38 11.5) scale(0.66)" fill-rule="evenodd" d="M58 10H46.5C45.5 3.7 40.5 0 32.5 0C24.6 0 19.5 3.7 19.5 9.2C19.5 22.7 59 13.9 59 37.2C59 49.5 48.4 57.2 33.1 57.2C17.5 57.2 7.7 49.6 7 36.4H18.7C19.6 43.3 25 47.3 33.4 47.3C42 47.3 47.4 43.7 47.4 37.9C47.4 24.1 8 33 8 9.5C8 -1.8 18.3 -10 32.7 -10C47.1 -10 57 -2.5 58 10Z"/>
+  <path transform="translate(107.66 11.5) scale(0.66)" fill-rule="evenodd" d="M56.5 35.5H17.4C18.8 43.2 24 47 32 47Q40.5 47 44 41.5H55Q50 57 32 57C17 57 7 46.5 7 32S17 7 32 7C47 7 57.2 17.6 56.5 35.5ZM17.5 27.5H46C44.3 20.6 39.5 17 32 17S19.3 20.6 17.5 27.5Z"/>
+  <path transform="translate(145.61 11.5) scale(0.66)" fill-rule="evenodd" d="M8 56V8H18V14C22 9 27 7 33 7Q44 7 48 16C52 10 58 7 65 7C76 7 83 14 83 27V56H72.5V29Q72.5 16.5 62 16.5Q50.75 16.5 50.75 30V56H40.25V29Q40.25 16.5 30 16.5Q18.5 16.5 18.5 30V56Z"/>
+  <path transform="translate(201.05 11.5) scale(0.66)" fill-rule="evenodd" d="M57.5 8V56H47.5V49Q41 57 30 57C16.5 57 7 46 7 32S16.5 7 30 7Q41 7 47.5 15V8ZM17 32a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/>
+  <path transform="translate(254.18 11.5) scale(0.66)" fill-rule="evenodd" d="M3 56L28 -9H41L66 56H53.7L48.4 41.5H20.2L14.9 56ZM23.7 31.7H44.9L34.3 2.8Z"/>
+  <path transform="translate(295.1 11.5) scale(0.66)" fill-rule="evenodd" d="M57.5 8V53C57.5 66.3 48 73 32.1 73C19.3 73 10.6 68.8 8.8 60.5H19.8Q22.4 64.5 32.1 64.5Q47 64.5 47 53V48Q41 55.5 30 55.5C16.5 55.5 7 45.3 7 31.2S16.5 7 30 7Q41 7 47.5 15V8ZM17.3 31.2C17.3 39.8 23.5 46 32.2 46S47 39.8 47 31.2S40.8 16.4 32.2 16.4S17.3 22.6 17.3 31.2Z"/>
+  <path transform="translate(333.71 11.5) scale(0.66)" fill-rule="evenodd" d="M56.5 35.5H17.4C18.8 43.2 24 47 32 47Q40.5 47 44 41.5H55Q50 57 32 57C17 57 7 46.5 7 32S17 7 32 7C47 7 57.2 17.6 56.5 35.5ZM17.5 27.5H46C44.3 20.6 39.5 17 32 17S19.3 20.6 17.5 27.5Z"/>
+  <path transform="translate(371.66 11.5) scale(0.66)" fill-rule="evenodd" d="M8 56V8H18V14.6Q24 7 34 7C46.4 7 53.5 14.4 53.5 28V56H43V29Q43 16.6 31.5 16.6Q18.5 16.6 18.5 30.8V56Z"/>
+  <path transform="translate(408.95 11.5) scale(0.66)" fill-rule="evenodd" d="M12 17.5H3V8H12V-5H22.5V8H37.5L32.75 17.5H22.5V39.4Q22.5 46.5 29.5 46.5H36V56H27Q12 56 12 41Z"/>
+</g>
+</svg>
